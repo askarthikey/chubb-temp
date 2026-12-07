@@ -1,0 +1,11 @@
+package com.day1;
+
+public class ExerMain {
+	public static void main(String[] args) {
+		InsurancePolicy p1 = new InsurancePolicy(1001, 500000, 10, c1);
+		InsurancePolicy p2 = new InsurancePolicy(1002, 750000, 15, c2);
+		InsurancePolicy p3 = new InsurancePolicy(1003, 1000000, 20, c1);
+		InsurancePolicy p4 = new InsurancePolicy(1004, 600000, 12, c3);
+		InsurancePolicy p5 = new InsurancePolicy(1005, 900000, 15, c2);
+	}
+}

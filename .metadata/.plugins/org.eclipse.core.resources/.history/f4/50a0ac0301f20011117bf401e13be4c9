@@ -1,0 +1,6 @@
+package com.day1;
+
+public class Customer {
+	private int customerId;
+	private String 
+}

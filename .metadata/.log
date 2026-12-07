@@ -1,0 +1,219 @@
+!SESSION 2026-12-07 09:14:55.291 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.5.1
+java.vendor=Ubuntu
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-07 09:15:00.437
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-07 09:15:11.923
+!MESSAGE Logback config file: /home/askarthikey/coding/chubb/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.201.20260831-2044.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:15:16.799
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:15:16.801
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.linux.x64
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:15:16.822
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.879
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Resolved ripgrep path: /home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856/rg
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.880
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Set GITHUB_COPILOT_RIPGREP_PATH_OVERRIDE=/home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856/rg
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.880
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.541.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.880
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Using tmpFolder for ripgrep: /home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.922
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.922
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-07 09:15:17.922
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[default] Policy watcher not available - continuing without policy watching: Unsupported platform
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.923
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.923
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.923
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.923
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.923
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Could not find any available embedding types. Error: noSession
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.926
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] HTTP settings changed; resetting Undici dispatchers. {
+  proxy: 'none',
+  noProxyCount: 0,
+  proxyStrictSSL: true,
+  hasProxyAuthorization: false,
+  hasProxyKerberosServicePrincipal: false
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.927
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.927
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.927
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] checkAndUpdateStatus: no session found, priming token
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.928
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.928
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.958
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 1 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:15:17.959
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 256 }
+!SESSION 2026-12-07 09:29:31.524 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.5.1
+java.vendor=Ubuntu
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-07 09:29:36.379
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-07 09:29:39.639
+!MESSAGE Logback config file: /home/askarthikey/coding/chubb/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.201.20260831-2044.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:29:43.858
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:29:43.860
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.linux.x64
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 09:29:43.870
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.841
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Resolved ripgrep path: /home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856/rg
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.842
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Using tmpFolder for ripgrep: /home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.842
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Set GITHUB_COPILOT_RIPGREP_PATH_OVERRIDE=/home/askarthikey/.cache/pkg/f2ee496a39139b8d9ad9408081217a55f1382cef4950100565d147d247364856/rg
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.842
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.541.0 initialized
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-07 09:29:44.889
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[default] Policy watcher not available - continuing without policy watching: Unsupported platform
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.889
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Could not find any available embedding types. Error: noSession
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.890
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.894
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] HTTP settings changed; resetting Undici dispatchers. {
+  proxy: 'none',
+  noProxyCount: 0,
+  proxyStrictSSL: true,
+  hasProxyAuthorization: false,
+  hasProxyKerberosServicePrincipal: false
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.895
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.895
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.896
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] checkAndUpdateStatus: no session found, priming token
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.896
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.896
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.933
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 1 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-07 09:29:44.933
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 256 }
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-12-07 09:56:33.988
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for FileSystemOption [in FileSystemOption.class [in jdk.internal.misc [in <module:java.base>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1044)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.extractJavadoc(ProposalInfo.java:93)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.computeInfo(ProposalInfo.java:78)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.getInfo(ProposalInfo.java:63)
+	at org.eclipse.jdt.internal.ui.text.java.AbstractJavaCompletionProposal.getAdditionalProposalInfo(AbstractJavaCompletionProposal.java:582)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-12-07 09:56:33.989
+!MESSAGE Unknown javadoc format for FileSystemOption [in FileSystemOption.class [in jdk.internal.misc [in <module:java.base>]]]
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-12-07 09:56:34.907
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for SystemOutput [in TerminalBuilder$SystemOutput.class [in jdk.internal.org.jline.terminal [in <module:jdk.internal.le>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1044)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.extractJavadoc(ProposalInfo.java:93)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.computeInfo(ProposalInfo.java:78)
+	at org.eclipse.jdt.internal.ui.text.java.ProposalInfo.getInfo(ProposalInfo.java:63)
+	at org.eclipse.jdt.internal.ui.text.java.AbstractJavaCompletionProposal.getAdditionalProposalInfo(AbstractJavaCompletionProposal.java:582)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-12-07 09:56:34.908
+!MESSAGE Unknown javadoc format for SystemOutput [in TerminalBuilder$SystemOutput.class [in jdk.internal.org.jline.terminal [in <module:jdk.internal.le>]]]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 11:12:05.240
+!MESSAGE [Info] Document is null for editor: Classes.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 11:12:05.241
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///home/askarthikey/coding/chubb/first-pro/src/com/day1/Classes.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-07 17:00:37.994
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///home/askarthikey/coding/chubb/FlightReservation/src/com/flights/ReservationCounterDemo.java

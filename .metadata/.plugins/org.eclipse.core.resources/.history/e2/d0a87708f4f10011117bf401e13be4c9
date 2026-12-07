@@ -1,0 +1,10 @@
+package com.day1;
+
+public class Welcome {
+	public static void main(String[] args) {
+		System.out.println("Welcome to java");
+	}
+}
+
+// java.lang is a default package available to all class and enterprise
+// java.lang.object is a super class of all classes

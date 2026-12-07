@@ -1,0 +1,18 @@
+package com.day1;
+
+public class ExerMain {
+	public static void main(String[] args) {
+		Customer c1 = new Customer(101, "Rahul", 25, "Hyderabad");
+		Customer new1=c1,new2=c1,new3=c1;
+		c1.customerName="Apoorva";
+		System.out.println(new1.getCustomerId());
+		Customer c2 = new Customer(102, "Priya", 28, "Bangalore");
+		InsurancePolicy p1 = new InsurancePolicy(1001, 500000, 10, c1);
+		InsurancePolicy p2 = new InsurancePolicy(1002, 750000, 15, c2);
+		InsurancePolicy p3 = null;
+		InsurancePolicy p4 = null;
+		InsurancePolicy p5 = null;
+		System.gc();
+		System.out.println("Main done");
+	}
+}

@@ -1,0 +1,54 @@
+package com.day1;
+
+import java.util.Scanner;
+
+public class AppMain {
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+
+		System.out.println("===== Insurance Registration======");
+
+		System.out.println("Enter Customer ID ");
+		int customerId = scanner.nextInt();
+		scanner.nextLine();
+
+		System.out.println("Enter Customer Name ");
+		String customerName = scanner.nextLine();
+
+		System.out.println("Enter Customer Age ");
+		int age = scanner.nextInt();
+
+		scanner.nextLine();
+
+		System.out.println("Enter Customer City ");
+		String city = scanner.nextLine();
+
+		System.out.println("Enter Policy Number ");
+		int policyNumber = scanner.nextInt();
+
+		System.out.println("Enter Coverage Amount (500000 /1000000/ 1500000) : ");
+		int coverageAmount = scanner.nextInt();
+		System.out.println("Enter Policy term (1 /2/ 3 Years) : ");
+
+		int policyTerm = scanner.nextInt();
+		Customer customer = new Customer(customerId, customerName, age, city);
+		InsurancePolicy insurancePolicy = new InsurancePolicy(policyNumber, coverageAmount, policyTerm, customer);
+		if (age < 18) {
+			System.out.println("Customer is not eligible");
+
+		} else if (age > 60) {
+			System.out.println("Manual underwriting required");
+
+		} else if (insurancePolicy.calculatePremium() < 0) {
+			System.out.println("Invalid Policy Details");
+		} else {
+
+			System.out.println("\n======Insurance Quotation=====");
+			customer.displayCustomerDetails();
+			System.out.println("===================");
+			insurancePolicy.displayPolicyDetails();
+			System.out.println("==================");
+		}
+		scanner.close();
+	}
+}

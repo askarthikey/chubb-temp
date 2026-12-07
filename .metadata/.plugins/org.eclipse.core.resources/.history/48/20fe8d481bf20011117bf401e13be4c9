@@ -1,0 +1,99 @@
+package com.day1;
+
+import java.util.Scanner;
+
+public class AppMain {
+
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("===== Insurance Registration =====");
+
+        System.out.println("Enter Customer ID:");
+        int customerId = scanner.nextInt();
+        scanner.nextLine();
+
+        System.out.println("Enter Customer Name:");
+        String customerName = scanner.nextLine();
+
+        System.out.println("Enter Customer Age:");
+        int age = scanner.nextInt();
+        scanner.nextLine();
+
+        System.out.println("Enter Customer City:");
+        String city = scanner.nextLine();
+
+        System.out.println("Enter Customer Email:");
+        String email = scanner.nextLine();
+
+        System.out.println("Enter Mobile Number:");
+        String mobileNumber = scanner.nextLine();
+
+        System.out.println("Enter Gender:");
+        String gender = scanner.nextLine();
+
+        Customer customer = new Customer(
+            customerId, customerName, age, city,
+            email, mobileNumber, gender
+        );
+
+        System.out.println("\nEnter Policy 1 Details");
+
+        System.out.println("Enter Policy Number:");
+        int policyNumber1 = scanner.nextInt();
+
+        System.out.println("Enter Coverage Amount:");
+        int coverageAmount1 = scanner.nextInt();
+
+        System.out.println("Enter Policy Term:");
+        int policyTerm1 = scanner.nextInt();
+
+        InsurancePolicy policy1 = new InsurancePolicy(
+            policyNumber1, coverageAmount1, policyTerm1, customer
+        );
+
+        System.out.println("\nEnter Policy 2 Details");
+
+        System.out.println("Enter Policy Number:");
+        int policyNumber2 = scanner.nextInt();
+
+        System.out.println("Enter Coverage Amount:");
+        int coverageAmount2 = scanner.nextInt();
+
+        System.out.println("Enter Policy Term:");
+        int policyTerm2 = scanner.nextInt();
+
+        InsurancePolicy policy2 = new InsurancePolicy(
+            policyNumber2, coverageAmount2, policyTerm2, customer
+        );
+
+        System.out.println("\n====== Insurance Quotation ======");
+
+        if (age < 18) {
+
+            System.out.println("Customer is not eligible");
+
+        } else if (age > 60) {
+
+            System.out.println("Manual underwriting required");
+
+        } else if (policy1.calculatePremium() < 0 ||
+                   policy2.calculatePremium() < 0) {
+
+            System.out.println("Invalid Policy Details");
+
+        } else {
+
+            customer.displayCustomerDetails();
+
+            System.out.println("\n====== Policy 1 ======");
+            policy1.displayPolicyDetails();
+
+            System.out.println("\n====== Policy 2 ======");
+            policy2.displayPolicyDetails();
+        }
+
+        scanner.close();
+    }
+}

@@ -1,0 +1,12 @@
+package com.day1;
+
+import java.util.Scanner;
+
+public class Br1 {
+	Scanner sc = new Scanner(System.in);
+	private void syso() {
+		// TODO Auto-generated method stub
+
+	}
+	
+}

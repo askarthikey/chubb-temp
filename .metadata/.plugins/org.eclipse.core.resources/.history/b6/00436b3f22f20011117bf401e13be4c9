@@ -1,0 +1,7 @@
+package com.day1;
+
+public class ExerMain {
+	public static void main(String[] args) {
+		InsurancePolicy i1 = new InsurancePolicy()
+	}
+}

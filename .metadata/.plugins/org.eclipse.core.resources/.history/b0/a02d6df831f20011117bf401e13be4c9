@@ -1,0 +1,38 @@
+package com.flights;
+
+public class Reservation {
+
+    int reservationId;
+    Passenger passenger;
+    Flight flight;
+    String reservationStatus;
+
+    static int totalReservationObjects = 0;
+
+    Reservation(int reservationId, Passenger passenger,
+                Flight flight, String reservationStatus) {
+
+        this.reservationId = reservationId;
+        this.passenger = passenger;
+        this.flight = flight;
+        this.reservationStatus = reservationStatus;
+
+        totalReservationObjects++;
+    }
+
+    void displayReservationDetails() {
+
+        System.out.println("Reservation ID: " + reservationId);
+        System.out.println("Status: " + reservationStatus);
+
+        passenger.displayPassengerDetails();
+        flight.displayFlightDetails();
+    }
+
+    static void displayReservationObjectCount() {
+
+        System.out.println(
+            "Total Reservation Objects: " + totalReservationObjects
+        );
+    }
+}

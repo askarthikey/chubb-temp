@@ -1,0 +1,9 @@
+package com.day1;
+
+import java.util.Scanner;
+
+public class Br1 {
+	Scanner sc = new Scanner(System.in);
+	syso
+	
+}

@@ -1,0 +1,5 @@
+package com.flights;
+
+public class AirlineConfig {
+
+}
