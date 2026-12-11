@@ -1,0 +1,10 @@
+package jdbcpro;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class ConnectionTest {
+	public static void main(String[] args) {
+		Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/chubbdb")
+	}
+}

@@ -1,0 +1,65 @@
+package com.dao;
+
+import java.sql.ResultSet;
+import java.sql.SQLException;
+
+import com.db.DBConnection;
+import com.exception.StudentException;
+import com.model.Student;
+
+public final class StudentDAOImpl implements StudentDAO {
+	String dataInsert = "insert into students(name, course) values(?,?)";
+
+	@Override
+	public void addStudent(Student student) throws StudentException {
+		// TODO Auto-generated method stub
+		try {
+			var con = DBConnection.getInstance().getConnection();
+			var ps = con.prepareStatement(dataInsert);
+			ps.setString(1,student.name());
+			ps.setString(2, student.course());
+			var rows = ps.executeUpdate();
+			if(rows>0) {
+				System.out.println("Used added!");
+			}
+			else {
+				throw new StudentException("Unable to add");
+			}
+		}
+		catch(SQLException | IllegalStateException e) {
+			throw new StudentException("Unable to insert student");
+		}
+		
+	}
+
+	@Override
+	public void getAllStudents() throws StudentException, SQLException {
+		// TODO Auto-generated method stub
+		String getStudents = "select * from students";
+		var con = DBConnection.getInstance().getConnection();
+		var ps = con.prepareStatement(getStudents);
+		var rs = ps.executeQuery();
+		while(rs.next()) {
+			System.out.println(rs.getString("name")+" "+rs.getString("course"));
+		}
+	}
+
+	@Override
+	public void getStudentById() throws StudentException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void updateStudentById() throws StudentException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void delteStudentById() throws StudentException {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

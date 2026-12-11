@@ -1,0 +1,7 @@
+
+package model;
+
+public record LifeInsurance(
+        PolicyDetails details
+) implements InsurancePolicy {
+}

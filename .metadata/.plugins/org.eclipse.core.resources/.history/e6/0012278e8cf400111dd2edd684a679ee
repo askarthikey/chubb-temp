@@ -1,0 +1,86 @@
+package insuranceapp2;
+
+import java.util.Comparator;
+import java.util.Map;
+import java.util.stream.Collectors;
+
+public class PolicyService {
+
+    // Task 3 - Display All Policies
+
+    public void displayAllPolicies() {
+        InsuranceData.policies.forEach(System.out::println);
+    }
+
+    // Task 4 - Search Policy
+
+    public void searchPolicy(String policyNumber) {
+        var policy = InsuranceData.policyMap.get(policyNumber);
+        if (policy != null) System.out.println("Policy Found\n" + policy);
+        else System.out.println("Policy Not Found");
+    }
+
+    // Task 5A - Active Policies
+
+    public void displayActivePolicies() {
+        InsuranceData.policies.stream().filter(p -> p.getStatus() == PolicyStatus.ACTIVE).forEach(System.out::println);
+    }
+
+    // Task 5B - Premium Greater Than 20000
+
+    public void displayHighPremiumPolicies() {
+        InsuranceData.policies.stream().filter(p -> p.getPremiumAmount() > 20000).forEach(System.out::println);
+    }
+
+    // Task 5C - Customers From Pune
+
+    public void displayPuneCustomers() {
+        InsuranceData.policies.stream().filter(p -> p.getCity().equalsIgnoreCase("Pune")).map(InsurancePolicy::getCustomerName).forEach(System.out::println);
+    }
+
+    // Task 5D - Sort Premium High To Low
+
+    public void sortByPremium() {
+        InsuranceData.policies.stream().sorted(Comparator.comparingDouble(InsurancePolicy::getPremiumAmount).reversed()).forEach(System.out::println);
+    }
+
+    // Task 5E - Total Premium
+
+    public double calculateTotalPremium() {
+        return InsuranceData.policies.stream().mapToDouble(InsurancePolicy::getPremiumAmount).sum();
+    }
+
+    // Task 5F - Average Claim
+
+    public double calculateAverageClaim() {
+        return InsuranceData.policies.stream().mapToDouble(InsurancePolicy::getClaimAmount).average().orElse(0);
+    }
+
+    // Task 5G - Count Active Policies
+
+    public long countActivePolicies() {
+        return InsuranceData.policies.stream().filter(p -> p.getStatus() == PolicyStatus.ACTIVE).count();
+    }
+
+    // Task 5H - Highest Claim
+
+    public InsurancePolicy findHighestClaim() {
+        return InsuranceData.policies.stream().max(Comparator.comparingDouble(InsurancePolicy::getClaimAmount)).orElseThrow();
+    }
+
+    // Task 5I - Customer Names Starting With R
+
+    public void displayCustomersStartingWithR() {
+        InsuranceData.policies.stream().filter(p -> p.getCustomerName().startsWith("R")).map(InsurancePolicy::getCustomerName).forEach(System.out::println);
+    }
+
+    // Task 5J - Group By Policy Type
+
+    public void groupByPolicyType() {
+        var groupedPolicies = InsuranceData.policies.stream().collect(Collectors.groupingBy(InsurancePolicy::getPolicyType));
+        groupedPolicies.forEach((type, list) -> {
+            System.out.println("\n" + type);
+            list.forEach(p -> System.out.println(p.getPolicyNumber() + " - " + p.getCustomerName()));
+        });
+    }
+}

@@ -1,0 +1,5 @@
+package jdbcpro;
+
+public class ConnectionTest {
+
+}

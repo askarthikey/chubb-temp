@@ -1,0 +1,17 @@
+package exceptiondemo;
+
+public class PremiumCalculator {
+	public static void main(String[] args) {
+		int coverageAmount = 500000;
+		int policyTerm = 0;
+		int premiumAmount;
+		try{
+			premiumAmount = coverageAmount/policyTerm;
+		}
+		catch(Exception e) {
+			System.out.println("Policy term cant be zero");
+		}
+		System.out.println(premiumAmount);
+		System.out.println("completed");
+	}
+}

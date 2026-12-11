@@ -1,0 +1,21 @@
+package flightdemo;
+
+public abstract sealed class Flight permits DomesticFlight,InternationalFlight {
+	protected int flightNumber;
+	protected String airlineName;
+	protected String source;
+	protected String destination;
+	protected double ticketPrice;
+	protected int availableSeats;
+	public Flight(int flightNumber, String airlineName, String source, String destination, double ticketPrice,
+			int availableSeats) {
+		super();
+		this.flightNumber = flightNumber;
+		this.airlineName = airlineName;
+		this.source = source;
+		this.destination = destination;
+		this.ticketPrice = ticketPrice;
+		this.availableSeats = availableSeats;
+	}
+	
+}

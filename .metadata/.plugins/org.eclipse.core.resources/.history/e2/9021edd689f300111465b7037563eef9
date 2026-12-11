@@ -1,0 +1,15 @@
+package com.main;
+
+import com.dao.BankDAO;
+import com.dao.BankingDAOImpl;
+import com.model.AccountType;
+
+public class BankingApp {
+	public static void main(String[] args) {
+		BankDAO bankingDAO = new BankingDAOImpl();
+		try {
+			bankingDAO.createAccount(101,"askii",1000,AccountType.SAVING_ACCOUNT);
+		}
+		
+	}
+}

@@ -1,0 +1,67 @@
+
+package com.main;
+
+import java.util.List;
+
+import com.dao.StudentDAO;
+import com.exception.StudentException;
+import com.factory.DAOFactory;
+import com.model.Student;
+import com.model.RegistrationResult;
+
+public class exe2Main {
+
+    public static void main(String[] args) {
+
+    	var students = List.of(
+    		    new Student("Apoorva", "Java", "apoorva@test.com"),
+    		    new Student("Mahesh", "Python", "mahesh@test.com"),
+    		    new Student("Haradeep", "Full Stack", "haradeep@test.com"),
+    		    new Student("Karthik", "Java", "karthik@test.com"),
+    		    new Student("Bharath", "Python", "bharath@test.com"),
+    		    new Student("Rithish", "Full Stack", "rithish@test.com"),
+    		    new Student("Srividya", "Java", "srividya@test.com"),
+    		    new Student("Vamshi", "Python", "vamshi@test.com"),
+    		    new Student("Nymeesha", "Full Stack", "nymeesha@test.com"),
+    		    new Student("Soham", "Java", "apoorva@test.com")
+    		);
+        StudentDAO studentDAO = DAOFactory.getStudentDAO();
+
+        try {
+            System.out.println("""
+                    =====================================
+                       BULK STUDENT REGISTRATION
+                    =====================================
+                    """);
+
+            var results = studentDAO.registerStudents(students);
+
+            var total = results.size();
+
+            var successful = results.stream()
+                    .filter(RegistrationResult::success)
+                    .count();
+
+            var failed = total - successful;
+
+            System.out.println("""
+                    =====================================
+                       REGISTRATION SUMMARY
+                    =====================================
+                    """);
+
+            System.out.println("Total Requests     : " + total);
+            System.out.println("Successful         : " + successful);
+            System.out.println("Failed             : " + failed);
+
+            System.out.println("""
+                    =====================================
+                    All registration tasks completed.
+                    =====================================
+                    """);
+
+        } catch (StudentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+    }
+}

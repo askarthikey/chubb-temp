@@ -1,0 +1,7 @@
+package stringapp;
+
+public class PolicySearchService {
+	public void searchPolicy(InsurancePolicy[] policies, String searchText, String searchType) {
+		
+	}
+}

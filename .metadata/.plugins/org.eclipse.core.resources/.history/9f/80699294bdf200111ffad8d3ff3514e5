@@ -1,0 +1,24 @@
+package stringapp;
+
+public class Customer {
+
+	private int customerId;
+	private String customerName;
+	private String city;
+
+	public Customer(int customerId, String customerName, String city) {
+		super();
+		this.customerId = customerId;
+		this.customerName = customerName;
+
+		this.city = city;
+	}
+
+	public void displayCustomerDetails() {
+		System.out.println("Customer ID " + customerId);
+		System.out.println("Customer Name " + customerName);
+
+		System.out.println("Customer City " + city);
+	}
+
+}

@@ -1,0 +1,13 @@
+package interfacedemo;
+
+public class MainApp {
+	public static void main(String[] args) {
+		Customer c1 = new Customer(101, "askii", "hyd");
+		Customer c2 = new Customer(102, "sai", "wgl");
+		Customer c3 = new Customer(103, "Karthikey","canada");
+		
+		Payable payment = new HealthInsurancePolicy("INS-1001", 500000, "Active", c1);
+		
+	}
+}
+

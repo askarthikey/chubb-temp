@@ -1,0 +1,6 @@
+package abstractdemo;
+
+public class LifeInsurancePolicy extends InsurancePolicy{
+	@Override
+	public 
+}

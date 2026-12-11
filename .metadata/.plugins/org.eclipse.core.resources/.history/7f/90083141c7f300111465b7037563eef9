@@ -1,0 +1,92 @@
+package flightdemo;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+public class Main {
+	static List<Flight> flights = new ArrayList<>();
+
+	   
+    static {
+        flights.addAll(List.of(
+
+            new DomesticFlight(
+                new FlightDetails(101, "Air India", "Pune",
+                    "Delhi", 5500, FlightStatus.SCHEDULED)
+            ),
+
+            new DomesticFlight(
+                new FlightDetails(102, "IndiGo", "Mumbai",
+                    "Bangalore", 4500, FlightStatus.BOARDING)
+            ),
+
+            new DomesticFlight(
+                new FlightDetails(103, "Vistara", "Delhi",
+                    "Mumbai", 6200, FlightStatus.DELAYED)
+            ),
+
+            new InternationalFlight(
+                new FlightDetails(201, "Emirates", "Mumbai",
+                    "Dubai", 18000, FlightStatus.SCHEDULED)
+            ),
+
+            new InternationalFlight(
+                new FlightDetails(202, "Qatar Airways", "Delhi",
+                    "London", 45000, FlightStatus.BOARDING)
+            ),
+
+            new InternationalFlight(
+                new FlightDetails(203, "Air India", "Bangalore",
+                    "Singapore", 22000, FlightStatus.DEPARTED)
+            )
+        ));
+    }
+
+    public static void main(String[] args) {
+
+ 
+//        System.out.println("===== ALL FLIGHTS =====");
+//
+//        flights.forEach(flight -> {
+//            FlightDetails d = flight.getFlightDetails();
+//
+//            System.out.println(
+//                d.flightNumber() + " | " +
+//                d.airline() + " | " +
+//                d.source() + " -> " +
+//                d.destination() + " | " +
+//                d.ticketPrice() + " | " +
+//                flight.getFlightCategory() + " | " +
+//                d.status()
+//            );
+//        });
+        
+//        flights.sort((f1,f2)->Double.compare(f1.getFlightDetails().ticketPrice(),f2.getFlightDetails().ticketPrice()));
+//        flights.forEach(f->System.out.println(f.getFlightDetails().airline()+" - "+f.getFlightDetails().ticketPrice()));
+//        
+//       System.out.println("FInd unique destinations");
+//       Set<String> destinations = new HashSet<String>();
+//       flights.forEach(f->destinations.add(f.getFlightDetails().destination()));
+//       System.out.println(destinations);
+        // 1.
+        long c = flights.stream().filter(f->f.getFlightDetails().status().equals(FlightStatus.SCHEDULED)).count();
+        System.out.println(c);
+       
+        // 2
+        Flight f =flights.stream().max((a,b)->Double.compare(a.getFlightDetails().ticketPrice(), b.getFlightDetails().ticketPrice())).orElseThrow();
+        System.out.println(f.getFlightDetails());
+//       //1
+//        System.out.println("1: ");
+//       flights.stream().filter(f->f.getFlightDetails().source().equals("Mumbai")).map(f->f.getFlightDetails().airline()).forEach(System.out::println);
+//       System.out.println("=================");
+//       //2
+//       System.out.println("2: ");
+//       flights.stream().filter(f->(f.getFlightDetails().ticketPrice()>=5000 && f.getFlightDetails().ticketPrice()<=20000)).map(f->f.getFlightDetails().airline()).forEach(System.out::println);
+//       System.out.println("=================");
+//       //3
+//       System.out.println("3: ");
+//       flights.stream().sorted((a,b)->a.getFlightDetails().airline().compareTo(b.getFlightDetails().airline())).map(f->f.getFlightDetails().airline()).forEach(System.out::println);
+
+}}

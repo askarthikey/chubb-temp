@@ -1,0 +1,12 @@
+package stringapp;
+
+public class PolicySearchService {
+	public void searchPolicy(InsurancePolicy[] policies, String searchText, String searchType) {
+		String keyword = searchText.strip();
+		switch(searchType.toLowerCase()) {
+		case "customer"->{
+			
+		}
+		}
+	}
+}

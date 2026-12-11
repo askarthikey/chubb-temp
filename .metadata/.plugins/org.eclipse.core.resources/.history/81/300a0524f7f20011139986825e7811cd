@@ -1,0 +1,5 @@
+package banking;
+
+public class BankingService {
+	public void deposit(double amount) throws InvalidAmountException;
+}

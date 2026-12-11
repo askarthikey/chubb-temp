@@ -1,0 +1,47 @@
+package insuranceapp;
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        var sc = new Scanner(System.in);
+        var service = new PolicyService();
+
+        System.out.println("========== ALL POLICIES ==========");
+        service.displayAllPolicies();
+
+        System.out.print("\nEnter Policy Number: ");
+        service.searchPolicy(sc.nextLine());
+
+        System.out.println("\n========== ACTIVE POLICIES ==========");
+        service.displayActivePolicies();
+
+        System.out.println("\n========== PREMIUM > 20000 ==========");
+        service.displayHighPremiumPolicies();
+
+        System.out.println("\n========== CUSTOMERS FROM PUNE ==========");
+        service.displayPuneCustomers();
+
+        System.out.println("\n========== PREMIUM SORTING ==========");
+        service.sortByPremium();
+
+        System.out.println("\nTotal Premium Collection: " + service.calculateTotalPremium());
+
+        System.out.println("Average Claim Amount: " + service.calculateAverageClaim());
+
+        System.out.println("Active Policies Count: " + service.countActivePolicies());
+
+        System.out.println("\n========== HIGHEST CLAIM ==========");
+        System.out.println(service.findHighestClaim());
+
+        System.out.println("\n========== CUSTOMERS STARTING WITH R ==========");
+        service.displayCustomersStartingWithR();
+
+        System.out.println("\n========== GROUP BY POLICY TYPE ==========");
+        service.groupByPolicyType();
+
+        sc.close();
+    }
+}

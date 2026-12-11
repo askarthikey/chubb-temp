@@ -1,0 +1,47 @@
+package com.main;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+import com.dao.StudentDAO;
+import com.exception.StudentException;
+import com.factory.DAOFactory;
+import com.model.Student;
+
+public class JDBCMain {
+	public static void main(String[] args) {
+		try {
+			var sc = new Scanner(System.in);
+//			System.out.println("Student Registration: ");
+//			System.out.println("Enter student Name: ");
+//			var name = sc.next();
+//			System.out.println("Enter course: ");
+//			var course = sc.next();
+//			var student  = new Student(name, course);
+
+			StudentDAO studentdao = DAOFactory.getStudentDAO();
+			List<Student> res =studentdao.getAllStudents();
+			if(res.size()==0) {
+				System.out.println("No students found");
+			}
+//			studentdao.addStudent(student);
+			System.out.println("Enter id to search : ");
+			var id = sc.nextInt();
+			
+			studentdao.getStudentById(id);
+			System.out.println("Enter id to update:");
+			id=sc.nextInt();sc.nextLine();
+			System.out.println("Enter name to update: ");
+			var newName =sc.next();
+			studentdao.updateStudentById(id, newName);
+			System.out.println("Enter id to delete: ");
+			id = sc.nextInt();
+			studentdao.delteStudentById(id);
+			sc.close();
+		}
+		catch(StudentException e) {
+			System.out.println(e.getMessage());
+		}
+	}
+}

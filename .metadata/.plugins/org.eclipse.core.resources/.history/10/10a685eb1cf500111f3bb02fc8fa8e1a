@@ -1,0 +1,25 @@
+package jdbcpro;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.util.Scanner;
+
+public class LoadExample {
+	public static void main(String[] args) {
+		//type-4 driver
+		String dataRetrieve = "selecct * from students"; 
+		Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/chubbdb","root","askaskask");
+		System.out.println("Connected "+connection);
+		Scanner sc = new Scanner(System.in);
+		String name=sc.next(),course= sc.next();
+		PreparedStatement pst = connection.prepareStatement(dataInsert);
+		pst.setString(1,name);
+		pst.setString(2, course);
+		int val = pst.executeUpdate();
+		if(val>0) {
+			System.out.println("User added");
+		}
+		sc.close();
+	}
+}

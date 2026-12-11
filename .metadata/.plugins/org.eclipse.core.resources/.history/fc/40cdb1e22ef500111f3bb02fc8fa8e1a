@@ -1,0 +1,87 @@
+package com.dao;
+
+import java.sql.ResultSet;
+import java.sql.SQLException;
+
+import com.db.DBConnection;
+import com.exception.StudentException;
+import com.model.Student;
+
+public final class StudentDAOImpl implements StudentDAO {
+	String dataInsert = "insert into students(name, course) values(?,?)";
+
+	@Override
+	public void addStudent(Student student) throws StudentException {
+		// TODO Auto-generated method stub
+		try {
+			var con = DBConnection.getInstance().getConnection();
+			var ps = con.prepareStatement(dataInsert);
+			ps.setString(1,student.name());
+			ps.setString(2, student.course());
+			var rows = ps.executeUpdate();
+			if(rows>0) {
+				System.out.println("Used added!");
+			}
+			else {
+				throw new StudentException("Unable to add");
+			}
+		}
+		catch(SQLException | IllegalStateException e) {
+			throw new StudentException("Unable to insert student");
+		}
+		
+	}
+
+	@Override
+	public void getAllStudents() throws StudentException{
+		// TODO Auto-generated method stub
+		String getStudents = "select * from students";
+		try {
+			var con = DBConnection.getInstance().getConnection();
+			var ps = con.prepareStatement(getStudents);
+			var rs = ps.executeQuery();
+			if(rs!=null) {
+				while(rs.next()) {
+					System.out.println(rs.getString("name")+" "+rs.getString("course"));
+				}
+			}
+			else System.out.println("No students found");
+			
+		}
+		catch(SQLException | IllegalStateException e) {
+			throw new StudentException("Unable to get details");
+		}
+	}
+
+	@Override
+	public void getStudentById(int id) throws StudentException {
+		try {
+		// TODO Auto-generated method stub
+			var conn = DBConnection.getInstance().getConnection();
+			String studentById = "select * from students where id = ?";
+			var ps = conn.prepareStatement(studentById);
+			ps.setInt(1,id);
+			var rs = ps.executeQuery();
+			if(rs.next()) {
+				System.out.println(rs.getInt("id")+" "+);
+			}
+		}
+		catch(SQLException | IllegalStateException e) {
+			throw StudentException("Couldnt found details");
+		}
+	}
+
+	@Override
+	public void updateStudentById(int id) throws StudentException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void delteStudentById(int id) throws StudentException {
+		// TODO Auto-generated method stub
+		
+	}
+
+
+}

@@ -1,0 +1,33 @@
+package banking;
+
+public class BankAccount implements BankingService {
+	private String accountHolder;
+	private double balance;
+	private TransactionValidator validator;
+	
+	public BankAccount(String accountHolder, double balance, TransactionValidator validator) {
+		super();
+		this.accountHolder = accountHolder;
+		this.balance = balance;
+		this.validator = validator;
+	}
+
+	@Override
+	public void deposit(double amount) throws InvalidAmountException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void withdraw(double amount) throws InsufficientFundsException,InvalidAmountException {
+		// TODO Auto-generated method stub
+		
+	}	
+
+	@Override
+	public double checkBalance() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+	
+}

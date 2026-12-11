@@ -1,0 +1,11 @@
+package exceptiondemo;
+
+public class PremiumCalculator {
+	public static void main(String[] args) {
+		int coverageAmount = 500000;
+		int policyTerm = 0;
+		int premiumAmount = coverageAmount/policyTerm;
+		System.out.println(premiumAmount);
+		System.out.println("completed");
+	}
+}

@@ -1,0 +1,20 @@
+package innerdemo;
+
+public class InnerMain {
+	public static void execute(WorkerInterface worker) {
+		worker.doSomeWork();
+	}
+	public static void main(String[] args) {
+		//old 
+		execute(new WorkerInterface() {
+			
+			@Override
+			public void doSomeWork() {
+				System.out.println("Calling the interface method");
+				
+			}
+		});
+		//new
+		execute(()->System.out.println("Calling via lambda"));
+	}
+}

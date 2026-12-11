@@ -1,0 +1,5 @@
+package innerdemo;
+
+public interface Calculator {
+
+}

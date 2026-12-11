@@ -1,0 +1,25 @@
+package insuranceapp2;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+
+public class InsuranceData {
+
+    public static ArrayList<InsurancePolicy> policies = new ArrayList<>();
+    public static HashMap<String, InsurancePolicy> policyMap = new HashMap<>();
+
+    static {
+        policies.add(new InsurancePolicy("INS101", "Rahul Sharma", "Health", 18000, 45000, PolicyStatus.ACTIVE, "Pune"));
+        policies.add(new InsurancePolicy("INS102", "Neha Singh", "Motor", 25000, 85000, PolicyStatus.ACTIVE, "Mumbai"));
+        policies.add(new InsurancePolicy("INS103", "Amit Verma", "Life", 30000, 120000, PolicyStatus.EXPIRED, "Pune"));
+        policies.add(new InsurancePolicy("INS104", "Rohan Mehta", "Health", 22000, 65000, PolicyStatus.ACTIVE, "Delhi"));
+        policies.add(new InsurancePolicy("INS105", "Priya Shah", "Motor", 17000, 35000, PolicyStatus.ACTIVE, "Pune"));
+        policies.add(new InsurancePolicy("INS106", "Karan Gill", "Life", 27000, 150000, PolicyStatus.EXPIRED, "Bengaluru"));
+        policies.add(new InsurancePolicy("INS107", "Riya Kapoor", "Health", 15000, 25000, PolicyStatus.ACTIVE, "Pune"));
+        policies.add(new InsurancePolicy("INS108", "Arjun Rao", "Motor", 26000, 72000, PolicyStatus.ACTIVE, "Hyderabad"));
+        policies.add(new InsurancePolicy("INS109", "Raj Patel", "Health", 29000, 90000, PolicyStatus.ACTIVE, "Pune"));
+        policies.add(new InsurancePolicy("INS110", "Simran Kaur", "Life", 31000, 175000, PolicyStatus.ACTIVE, "Chandigarh"));
+
+        policies.forEach(p -> policyMap.put(p.getPolicyNumber(), p));
+    }
+}

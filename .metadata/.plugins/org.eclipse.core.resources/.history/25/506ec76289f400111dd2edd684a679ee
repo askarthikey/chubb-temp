@@ -1,0 +1,5 @@
+package insuranceapp;
+
+public enum PolicyStatus {
+
+}

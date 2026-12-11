@@ -1,0 +1,9 @@
+package interfacedemo;
+
+public interface Renewable {
+	public double calculateRenewedPremium();
+	
+	public default renewMessage() {
+		System.out.println("Policy is eligible");
+	}
+}

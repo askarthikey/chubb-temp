@@ -1,0 +1,23 @@
+package abstractdemo;
+
+public class MainApp {
+	public static void main(String[] args) {
+		Customer c1 = new Customer(101, "askii", "hyd");
+		Customer c2 = new Customer(102, "sai", "wgl");
+		Customer c3 = new Customer(103, "Karthikey","canada");
+		
+		InsurancePolicy[] policies = new InsurancePolicy[5];
+		policies[0] = new HealthInsurancePolicy("POL101", 500000, "Active", c1);
+		policies[1] = new LifeInsurancePolicy ("POL102", 750000, "Active", c2,2);
+		policies[2] = new HealthInsurancePolicy  ("POL103", 300000, "Expired", c3);
+		policies[3] = new LifeInsurancePolicy ("POL104", 900000, "Active", c1,3);
+		policies[4] = new HealthInsurancePolicy("POL105", 450000, "Pending", c2);
+		for(InsurancePolicy policy:policies) {
+			policy.generateSummary();
+			
+			System.out.println("==========================");
+			System.out.println("Total polies: "+ InsurancePolicy.getTotalPolicies());
+		}
+	}
+}
+

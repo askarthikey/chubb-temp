@@ -1,0 +1,15 @@
+package banking;
+
+public class BankAccount implements BankingService {
+	private String accountHolder;
+	private double balance;
+	private TransactionValidator validator;
+	
+	public BankAccount(String accountHolder, double balance, TransactionValidator validator) {
+		super();
+		this.accountHolder = accountHolder;
+		this.balance = balance;
+		this.validator = validator;
+	}
+	
+}

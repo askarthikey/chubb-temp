@@ -1,0 +1,5 @@
+package innerdemo;
+
+public interface NumberChecker {
+	public bool eveOddCheck(int n);
+}

@@ -1,0 +1,5 @@
+package flightdemo;
+
+public enum FlightStatus {
+
+}

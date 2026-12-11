@@ -1,0 +1,8 @@
+package com.dao;
+
+import com.exception.BankException;
+import com.model.BankAccount;
+
+public interface BankDAO {
+	public void createAccount(BankAccount account) throws BankException;
+}

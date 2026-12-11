@@ -1,0 +1,34 @@
+package com.dao;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.exception.BankException;
+import com.model.BankAccount;
+
+public class BankingDAOImpl implements BankDAO {
+	
+	private List<BankAccount> accounts = new ArrayList<>();
+
+	@Override
+	public void createAccount(BankAccount account) throws BankException {
+		// TODO Auto-generated method stub
+		if(account.balance()<0) {
+			throw new BankException("Invalid opening balance");
+		}
+		for(BankAccount existing: accounts) {
+			if(existing.accountNumber() == account.accountNumber()) {
+				throw new BankException("Account already exists");
+			}
+		}
+		accounts.add(account);
+		System.out.println("Account created");
+	}
+
+	@Override
+	public List<BankAccount> loadAllAccounts() {
+		// TODO Auto-generated method stub
+		return accounts;
+	}
+
+}

@@ -1,0 +1,12 @@
+package flightdemo;
+
+public class DomesticFlight(
+		int flightNumber;
+		String airlineName;
+		String source;
+		String destination;
+		double ticketPrice;
+		int availableSeats;
+		) implements Flight {
+
+}

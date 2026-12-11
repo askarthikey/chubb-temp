@@ -1,0 +1,15 @@
+package com.dao;
+
+import java.util.List;
+
+import com.exception.BankException;
+import com.model.AccountType;
+import com.model.BankAccount;
+
+public interface BankDAO {
+	public void createAccount(BankAccount account) throws BankException;
+	public List<BankAccount> loadAllAccounts();
+	public BankAccount searchAccount(int accNo) throws BankException;
+	public void deleteAccount(int accNo) throws BankException;
+	public List<BankAccount> getAccountByType(AccountType type);
+}

@@ -1,0 +1,25 @@
+package stringapp;
+
+
+public class InsurancePolicy {
+	private String policyNumber;
+	private double coverageAmount;
+	private String status;
+	private static int totalPolicies = 0;
+	private Customer customer;
+
+	public InsurancePolicy(String policyNumber, double coverageAmount, String status, Customer customer) {
+		super();
+		this.policyNumber = policyNumber.strip();
+		this.coverageAmount = coverageAmount;
+		this.status = status;
+		this.customer = customer;
+		totalPolicies++;
+	}
+	public String generateSummary() {
+		return "Policy: "+policyNumber+" | Customer: "+customer.getCustomerName()+" | Coverage: "+coverageAmount+" | Status: "+status;
+	}
+	public static int getTotalPolicies() {
+		return totalPolicies;
+	}
+}

@@ -1,0 +1,9 @@
+
+package model;
+
+public enum PolicyStatus {
+    ACTIVE,
+    PENDING,
+    EXPIRED,
+    CANCELLED
+}

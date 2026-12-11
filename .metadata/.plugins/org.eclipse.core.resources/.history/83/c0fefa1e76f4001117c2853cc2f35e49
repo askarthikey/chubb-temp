@@ -1,0 +1,8 @@
+
+package model;
+
+public sealed interface InsurancePolicy
+        permits HealthInsurance, LifeInsurance {
+
+    PolicyDetails details();
+}

@@ -1,0 +1,13 @@
+package com.factory;
+
+import com.dao.StudentDAO;
+import com.dao.StudentDAOImpl;
+
+public class DAOFactory {
+	private DAOFactory() {
+		
+	}
+	public static StudentDAO get StudentDAO() {
+		return new StudentDAOImpl()
+	}
+}

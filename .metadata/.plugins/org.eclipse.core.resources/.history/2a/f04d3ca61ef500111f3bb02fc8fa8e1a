@@ -1,0 +1,3 @@
+db.url = jdbc:mysql://localhost:3306/chubbdb
+db.username = "root"
+db.password = "askaskask"

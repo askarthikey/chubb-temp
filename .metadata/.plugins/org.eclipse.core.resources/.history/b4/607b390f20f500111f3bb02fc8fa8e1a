@@ -1,0 +1,18 @@
+package com.db;
+
+import java.util.Properties;
+
+// use factory pattern
+// singleton pattern => make constructor private
+public class DBConnection {
+	private static DBConnection instance;
+	private String url;
+	private String username;
+	private String password;
+	private DBConnection(){
+		var properties = new Properties();
+		try {
+			var input = DBConnection.class.getResourceAsStream("./db.properties")
+		}
+	}
+}

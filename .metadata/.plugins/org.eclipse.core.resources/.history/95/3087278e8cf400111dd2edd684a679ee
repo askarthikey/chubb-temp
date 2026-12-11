@@ -1,0 +1,5 @@
+package insuranceapp2;
+
+public enum PolicyStatus {
+    ACTIVE, EXPIRED
+}

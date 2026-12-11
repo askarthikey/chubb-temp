@@ -1,0 +1,21 @@
+package jdbcpro;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class InsertDemo{
+	public static void main (String[] args) throws SQLException{
+		//type-4 driver
+		String dataInsert = "insert into students(name, course) values('apoorva','java')"; 
+		Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/chubbdb","root","askaskask");
+		System.out.println("Connected "+connection);
+		Statement st = connection.createStatement();
+		int val = st.executeUpdate(dataInsert);
+		if(val>0) {
+			System.out.println("User added");
+		}
+		
+	}
+}

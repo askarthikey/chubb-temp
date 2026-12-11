@@ -1,0 +1,10 @@
+package banking;
+
+public interface BankingService {
+	public void deposit(double amount) throws InsufficientFundsException;
+	public void withdraw(double amount) throws InsufficientAmountException;
+	public double checkBalance();
+	public default void openFDAccount() {
+		System.out.println("Optional for customers");
+	}
+}
